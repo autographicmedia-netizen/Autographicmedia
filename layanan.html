@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan | Autographic Media</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        #mobile-menu { transition: all 0.3s ease-in-out; max-height: 0; overflow: hidden; }
+        #mobile-menu.active { max-height: 450px; padding-bottom: 1.5rem; }
+    </style>
+</head>
+<body class="bg-white text-slate-900">
+
+    <header class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter text-slate-900">
+                <a href="index.html">AUTOGRAPHIC MEDIA<span class="text-blue-600">.</span></a>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a href="index.html" class="nav-link text-sm font-semibold hover:text-blue-600 transition">Beranda</a>
+                <a href="tentang.html" class="nav-link text-sm font-semibold hover:text-blue-600 transition">Tentang</a>
+                <a href="layanan.html" class="nav-link text-sm font-semibold text-blue-600 transition">Layanan</a>
+                <a href="merchandise.html" class="nav-link text-sm font-semibold hover:text-blue-600 transition">Merchandise</a>
+                <a href="berita.html" class="nav-link text-sm font-semibold hover:text-blue-600 transition">Berita</a>
+                <a href="https://wa.me/6282262838032" target="_blank" class="bg-slate-900 text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-blue-600 transition shadow-lg shadow-slate-200">Hubungi Kami</a>
+            </nav>
+            <button id="menu-btn" class="md:hidden text-slate-900">
+                <svg xmlns="http://www.w3.org/2000/svg" id="menu-icon" class="h-6 w-6 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="md:hidden bg-white border-b border-slate-100 px-6 flex flex-col gap-4">
+            <a href="index.html" class="mobile-link text-sm font-bold text-slate-600">Beranda</a>
+            <a href="tentang.html" class="mobile-link text-sm font-bold text-slate-600">Tentang</a>
+            <a href="layanan.html" class="mobile-link text-sm font-bold text-blue-600">Layanan</a>
+            <a href="merchandise.html" class="mobile-link text-sm font-bold text-slate-600">Merchandise</a>
+            <a href="berita.html" class="mobile-link text-sm font-bold text-slate-600">Berita</a>
+            <a href="https://wa.me/6282262838032" target="_blank" class="mobile-link text-sm font-bold text-blue-600 pt-2">Hubungi Kami</a>
+        </div>
+    </header>
+
+    <main class="pt-44 pb-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h1 class="text-6xl font-black italic mb-20 text-center uppercase">Solusi Media Kreatif<span class="text-blue-600">.</span></h1>
+
+            <div class="mb-32">
+                <div class="flex items-center gap-4 mb-10">
+                    <div class="h-px bg-slate-200 flex-grow"></div>
+                    <h2 class="text-2xl font-bold uppercase tracking-widest text-blue-600">Rental Kamera & Alat</h2>
+                    <div class="h-px bg-slate-200 flex-grow"></div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-10 bg-slate-50 rounded-[3rem] hover:bg-slate-900 group transition-all duration-500">
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-white">DSLR & Mirrorless</h3>
+                        <p class="text-sm text-slate-500 group-hover:text-slate-400 mb-6">Tersedia berbagai tipe dari brand ternama: Canon, Nikon, Sony, dan Fujifilm.</p>
+                        <ul class="text-xs space-y-2 text-slate-400 font-bold uppercase tracking-tighter">
+                            <li>• Canon EOS Series</li>
+                            <li>• Sony Alpha Series</li>
+                            <li>• Fujifilm X-Series</li>
+                        </ul>
+                    </div>
+                    <div class="p-10 bg-slate-50 rounded-[3rem] hover:bg-slate-900 group transition-all duration-500">
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-white">Lensa & Optik</h3>
+                        <p class="text-sm text-slate-500 group-hover:text-slate-400 mb-6">Lensa Fix, Wide, dan Tele untuk menunjang kualitas visual yang maksimal.</p>
+                        <ul class="text-xs space-y-2 text-slate-400 font-bold uppercase tracking-tighter">
+                            <li>• Lensa Fix 50mm / 35mm</li>
+                            <li>• Lensa Kit & Sapujagat</li>
+                            <li>• Lensa Telephoto</li>
+                        </ul>
+                    </div>
+                    <div class="p-10 bg-slate-50 rounded-[3rem] hover:bg-slate-900 group transition-all duration-500">
+                        <h3 class="text-xl font-bold mb-4 group-hover:text-white">Aksesoris Pendukung</h3>
+                        <p class="text-sm text-slate-500 group-hover:text-slate-400 mb-6">Kelengkapan audio, lighting, dan stabilitas untuk produksi video profesional.</p>
+                        <ul class="text-xs space-y-2 text-slate-400 font-bold uppercase tracking-tighter">
+                            <li>• Tripod & Monopod</li>
+                            <li>• Stabilizer / Gimbal</li>
+                            <li>• Microphone & Lighting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-32">
+                <div class="flex items-center gap-4 mb-10">
+                    <div class="h-px bg-slate-200 flex-grow"></div>
+                    <h2 class="text-2xl font-bold uppercase tracking-widest text-blue-600">Jasa Dokumentasi</h2>
+                    <div class="h-px bg-slate-200 flex-grow"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="bg-blue-600 p-12 rounded-[4rem] text-white">
+                        <h3 class="text-3xl font-black mb-6 italic">Event & Wedding</h3>
+                        <p class="text-blue-100 mb-8 leading-relaxed">Layanan fotografer profesional untuk mengabadikan momen spesial seperti pernikahan, wisuda, hingga acara korporat.</p>
+                        <a href="https://wa.me/6282262838032" class="inline-block px-8 py-3 bg-white text-blue-600 rounded-full font-bold text-xs uppercase">Konsultasi Jadwal</a>
+                    </div>
+                    <div class="bg-slate-900 p-12 rounded-[4rem] text-white">
+                        <h3 class="text-3xl font-black mb-6 italic">Commercial Content</h3>
+                        <p class="text-slate-400 mb-8 leading-relaxed">Produksi foto produk katalog, video cinematic untuk Reels/TikTok, dan kebutuhan branding digital lainnya.</p>
+                        <a href="https://wa.me/6282262838032" class="inline-block px-8 py-3 bg-blue-600 text-white rounded-full font-bold text-xs uppercase">Lihat Portofolio</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-32">
+                <div class="flex items-center gap-4 mb-10">
+                    <div class="h-px bg-slate-200 flex-grow"></div>
+                    <h2 class="text-2xl font-bold uppercase tracking-widest text-blue-600">Percetakan & Merchandise</h2>
+                    <div class="h-px bg-slate-200 flex-grow"></div>
+                </div>
+                <div class="grid md:grid-cols-4 gap-6 text-center">
+                    <div class="p-8 border border-slate-100 rounded-3xl">
+                        <div class="text-3xl mb-4">👕</div>
+                        <h4 class="font-bold">Apparel</h4>
+                        <p class="text-xs text-slate-400 mt-2">Kaos, Hoodie, Seragam</p>
+                    </div>
+                    <div class="p-8 border border-slate-100 rounded-3xl">
+                        <div class="text-3xl mb-4">☕</div>
+                        <h4 class="font-bold">Custom Gift</h4>
+                        <p class="text-xs text-slate-400 mt-2">Mug, Tumbler, Totebag</p>
+                    </div>
+                    <div class="p-8 border border-slate-100 rounded-3xl">
+                        <div class="text-3xl mb-4">📢</div>
+                        <h4 class="font-bold">Promotion</h4>
+                        <p class="text-xs text-slate-400 mt-2">Banner, Spanduk, Kartu Nama</p>
+                    </div>
+                    <div class="p-8 border border-slate-100 rounded-3xl">
+                        <div class="text-3xl mb-4">🖼️</div>
+                        <h4 class="font-bold">Printing</h4>
+                        <p class="text-xs text-slate-400 mt-2">Stiker, Brosur, Poster</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+<footer class="bg-slate-900 text-white pt-24 pb-12 px-6">
+    <div class="max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-4 gap-12 mb-20">
+            
+            <div class="col-span-2 md:col-span-1">
+                <div class="text-2xl font-black mb-6 uppercase tracking-tighter">
+                    AUTOGRAPHIC MEDIA<span class="text-blue-500">.</span>
+                </div>
+                <p class="text-slate-400 leading-relaxed mb-6">
+                    Mitra kreatif terpercaya di Cirebon sejak 2022. Spesialis dalam rental alat multimedia, dokumentasi profesional, dan produksi merchandise berkualitas tinggi.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 transition shadow-lg">
+                        <span class="text-xs font-bold">IG</span>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 transition shadow-lg">
+                        <span class="text-xs font-bold">FB</span>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 transition shadow-lg">
+                        <span class="text-xs font-bold">YT</span>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h5 class="font-bold mb-8 text-white uppercase tracking-[0.2em] text-xs">Navigasi Utama</h5>
+                <ul class="space-y-4 text-slate-400 text-sm font-medium">
+                    <li><a href="index.html" class="hover:text-blue-400 hover:translate-x-2 transition-all inline-block">Beranda</a></li>
+                    <li><a href="tentang.html" class="hover:text-blue-400 hover:translate-x-2 transition-all inline-block">Tentang Kami</a></li>
+                    <li><a href="layanan.html" class="hover:text-blue-400 hover:translate-x-2 transition-all inline-block">Layanan Kami</a></li>
+                    <li><a href="merchandise.html" class="hover:text-blue-400 hover:translate-x-2 transition-all inline-block">Katalog Merchandise</a></li>
+                    <li><a href="berita.html" class="hover:text-blue-400 hover:translate-x-2 transition-all inline-block">Berita & Update</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="font-bold mb-8 text-white uppercase tracking-[0.2em] text-xs">Layanan Kami</h5>
+                <ul class="space-y-4 text-slate-400 text-sm font-medium">
+                    <li class="flex items-center gap-2">
+                        <span class="text-blue-500">▹</span> Rental Kamera & Lensa
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-blue-500">▹</span> Jasa Dokumentasi Event
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-blue-500">▹</span> Percetakan & Branding
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-blue-500">▹</span> Pembuatan Merchandise
+                    </li>
+                </ul>
+            </div>
+
+            <div>
+                <h5 class="font-bold mb-8 text-white uppercase tracking-[0.2em] text-xs">Informasi Kontak</h5>
+                <ul class="space-y-5 text-slate-400 text-sm">
+                    <li class="flex gap-4">
+                        <span class="text-blue-500 font-bold">WA</span>
+                        <a href="https://wa.me/6282262838032" target="_blank" class="hover:text-white transition">0822-6283-8032</a>
+                    </li>
+                    <li class="flex gap-4">
+                        <span class="text-blue-500 font-bold">LOC</span>
+                        <span>Jl. Kayuwalang, Karyamulya, Kec. Kesambi, Kota Cirebon</span>
+                    </li>
+                    <li class="flex gap-4 border-t border-slate-800 pt-5 mt-5">
+                        <span class="text-blue-500 font-bold italic">Jam Operasional:</span>
+                    </li>
+                    <li class="text-xs uppercase tracking-widest text-slate-500">
+                        Senin - Minggu<br>
+                        <span class="text-slate-300">08.00 - 21.00 WIB</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pt-12 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-4">
+                <p class="text-slate-500 text-sm italic">"Elevating your visual presence."</p>
+            </div>
+            <p class="text-slate-600 text-[10px] uppercase tracking-[0.3em] font-bold">
+                &copy; 2022 Autographic Media. All Rights Reserved.
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            menuIcon.classList.toggle('rotate-90');
+        });
+    </script>
+</body>
+</html>
